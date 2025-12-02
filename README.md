@@ -22,6 +22,11 @@ A curated collection of powerful and ready-to-use n8n workflows to supercharge y
 - [📱 Social Media Workflows](#-social-media-workflows)
 - [💬 Support & Chatbot Workflows](#-support--chatbot-workflows)
 
+## ⭐ Support the Project
+
+If you find this project helpful, **please consider giving it a star on GitHub** — it really helps! 🌟
+
+[![Star History](https://api.star-history.com/svg?repos=AtharvaDomale/awesome-n8n-templates&type=date)](https://star-history.com/#AtharvaDomale/awesome-n8n-templates)
 
 > **Total Workflows:** 500+  
 > **Categories:** 13
