@@ -4555,3 +4555,64 @@ If you find this project helpful, **please consider giving it a star on GitHub**
 **Total Workflows:** 4517
 **Source Files:** n8n_ai_multimodel2_workflows.csv, n8n_crypto_workflows.csv, n8n_docextract_workflows.csv, n8n_hr_workflows.csv, n8n_marketresearch_workflows.csv, n8n_projectmanage_workflows.csv, n8n_sales_crm_workflows.csv, n8n_sales_leadgene_workflows.csv, n8n_sales_leadnur_workflows.csv, n8n_secopseng_workflows.csv, n8n_secops_workflows.csv, n8n_socialmedia_workflows.csv, n8n_supportchatbot_workflows.csv
 **Generated:** 2025-09-26 08:53:18
+## 🚀 Quick Start for Beginners
+
+### Prerequisites
+
+Before using a workflow from this collection, make sure you have:
+
+- An active [n8n](https://n8n.io/) Cloud account or a self-hosted n8n installation
+- Access to the services required by the selected workflow
+- API keys or credentials for connected applications
+- Permission to import and edit workflows in your n8n workspace
+
+### Installation and Import Steps
+
+1. Open the `Templates` folder in this repository.
+2. Select a workflow category that matches your requirements.
+3. Download the required `.json` workflow file.
+4. Sign in to your n8n account.
+5. Create a new workflow.
+6. Open the workflow menu.
+7. Select **Import from File**.
+8. Choose the downloaded `.json` file.
+9. Review all imported nodes before running the workflow.
+
+### How to Configure and Use a Workflow
+
+After importing a template:
+
+1. Open every node that displays a warning.
+2. Connect your own accounts and credentials.
+3. Replace placeholder URLs, email addresses, document IDs, and sample values.
+4. Check the trigger, schedule, time zone, and webhook settings.
+5. Run the workflow manually using test data.
+6. Check the output of every node.
+7. Activate the workflow only after a successful test.
+
+> [!IMPORTANT]
+> Workflow templates do not contain working credentials. Never upload passwords, API keys, access tokens, or private customer information to GitHub.
+
+### Common Troubleshooting
+
+| Problem | Suggested solution |
+|---|---|
+| A node shows a credential error | Create or select the required credential in n8n |
+| The workflow does not start | Check whether its trigger or webhook is active |
+| A required node is unavailable | Install the required community node or update n8n |
+| Imported fields are empty | Replace template placeholders with your own values |
+| The workflow uses the wrong time | Check the workflow and n8n instance time zones |
+| An API request fails | Verify the API key, endpoint, permissions, and usage limits |
+
+### How to Contribute
+
+1. Fork this repository.
+2. Clone the fork to your computer.
+3. Create a new feature branch.
+4. Add or improve one workflow or documentation section.
+5. Test the changes where applicable.
+6. Commit the changes with a meaningful message.
+7. Push the feature branch to your GitHub fork.
+8. Create a pull request to the original repository.
+
+For workflow submission requirements, read [`guidelines.md`](guidelines.md).
